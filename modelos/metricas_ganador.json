@@ -1,0 +1,120 @@
+{
+  "algoritmo": "M2_XGBoost",
+  "preprocesamiento": "P2_Habitos_YeoJohnson",
+  "benchmark": "Preventivo",
+  "accuracy": 0.7967,
+  "f1_macro": 0.7939,
+  "cv_f1_macro": "0.7943 ± 0.0114",
+  "tiempo_fit_s": 0.6919,
+  "ms_por_muestra": 0.0571,
+  "tamano_kb": 3444.5,
+  "hiperparametros": {
+    "clf__subsample": 1.0,
+    "clf__reg_lambda": 5.0,
+    "clf__reg_alpha": 0.0,
+    "clf__n_estimators": 200,
+    "clf__min_child_weight": 1,
+    "clf__max_depth": 8,
+    "clf__learning_rate": 0.2,
+    "clf__colsample_bytree": 0.6
+  },
+  "columnas": [
+    "Gender",
+    "Age",
+    "family_history_with_overweight",
+    "FAVC",
+    "FCVC",
+    "NCP",
+    "CAEC",
+    "SMOKE",
+    "CH2O",
+    "SCC",
+    "FAF",
+    "TUE",
+    "CALC",
+    "MTRANS_Automobile",
+    "MTRANS_Public_Transportation",
+    "MTRANS_Two_Wheels",
+    "MTRANS_Walking"
+  ],
+  "clases": {
+    "0": "Insufficient_Weight",
+    "1": "Normal_Weight",
+    "2": "Overweight_Level_I",
+    "3": "Overweight_Level_II",
+    "4": "Obesity_Type_I",
+    "5": "Obesity_Type_II",
+    "6": "Obesity_Type_III"
+  },
+  "rangos": {
+    "Gender": [
+      0.0,
+      1.0
+    ],
+    "Age": [
+      14.0,
+      61.0
+    ],
+    "family_history_with_overweight": [
+      0.0,
+      1.0
+    ],
+    "FAVC": [
+      0.0,
+      1.0
+    ],
+    "FCVC": [
+      1.0,
+      3.0
+    ],
+    "NCP": [
+      1.0,
+      4.0
+    ],
+    "CAEC": [
+      0.0,
+      3.0
+    ],
+    "SMOKE": [
+      0.0,
+      1.0
+    ],
+    "CH2O": [
+      1.0,
+      3.0
+    ],
+    "SCC": [
+      0.0,
+      1.0
+    ],
+    "FAF": [
+      0.0,
+      3.0
+    ],
+    "TUE": [
+      0.0,
+      2.0
+    ],
+    "CALC": [
+      0.0,
+      2.0
+    ],
+    "MTRANS_Automobile": [
+      0.0,
+      1.0
+    ],
+    "MTRANS_Public_Transportation": [
+      0.0,
+      1.0
+    ],
+    "MTRANS_Two_Wheels": [
+      0.0,
+      1.0
+    ],
+    "MTRANS_Walking": [
+      0.0,
+      1.0
+    ]
+  },
+  "fecha": "2026-11-28 07:17"
+}
